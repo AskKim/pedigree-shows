@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-shows",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Shows management, show results editor, show documents, and transfer card plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -29,6 +29,10 @@
     "./showResults": {
       "types": "./src/showResults.ts",
       "import": "./src/showResults.ts"
+    },
+    "./showDocuments": {
+      "types": "./src/showDocuments.ts",
+      "import": "./src/showDocuments.ts"
     }
   },
   "files": [
